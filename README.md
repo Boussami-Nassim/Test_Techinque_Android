@@ -1,7 +1,7 @@
 # AndroidRecruitmentTestApp
 ## ÉNONCÉ
 
-Vous devez améliorer une application native Android affichant la liste des items suivant (titres d'albums) : https://static.leboncoin.fr/img/shared/technical-test.json
+Vous devez améliorer une application native Android affichant la liste des items suivant (titres d'albums) : https://leboncoin.github.io/android-technical-test/technical-test.json
 
 ### Prérequis 
 
@@ -50,7 +50,7 @@ Si plus de temps est nécessaire, merci de le demander.
 
 ## ASSIGNMENT
 
-You must improve a native Android application displaying the following items (album titles): https://static.leboncoin.fr/img/shared/technical-test.json
+You must improve a native Android application displaying the following items (album titles): https://leboncoin.github.io/android-technical-test/technical-test.json
 
 ### Prerequisites
 
