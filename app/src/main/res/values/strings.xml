@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">Android RecruitmentTest App</string>
+
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+    <string name="error_server">The server is not responding right now. Please try again later.</string>
+    <string name="error_not_found">This album is no longer available.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="action_retry">Retry</string>
+
+    <string name="albums_title">Albums</string>
+    <string name="albums_empty">No albums to show.</string>
+    <string name="albums_no_favorites">No favorites yet. Tap the heart on an album to add it.</string>
+    <string name="albums_filter_label">Show</string>
+    <string name="albums_filter_all">All albums</string>
+    <string name="albums_filter_favorites">Favorites</string>
+
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+
+    <string name="album_item_album_number">Album #%1$d</string>
+    <string name="album_item_item_number">Item #%1$d</string>
+
+    <string name="details_title">Details</string>
+    <string name="details_back">Back</string>
 </resources>
